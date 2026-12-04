@@ -2,7 +2,6 @@ package com.example.demo.model;
 
 public class Hobby extends Aktivitas implements Ringkasable {
     private String hobby;
-    private int waktu;
 
     public Hobby() {
         super();
@@ -22,7 +21,7 @@ public class Hobby extends Aktivitas implements Ringkasable {
     }
 
     public boolean isRoutineHobby() {
-        return waktu >= 2;
+        return getWaktu() >= 2;
     }
 
     @Override
